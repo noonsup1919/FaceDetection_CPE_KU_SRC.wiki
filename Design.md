@@ -1,4 +1,8 @@
 การออกแบบ
 1.การออกแบบหน้าตา Interface
 ***
-![](https://www.img.in.th/images/c08f518d08af00b82d46358f24a3f6e0.png)
+
+![](https://www.img.in.th/images/b65fe2668a37921001d91989d2587035.png)
+
+1.ตัวกล้องที่แสดงผล
+2.ปุ่ม Play คือปุ่ม
