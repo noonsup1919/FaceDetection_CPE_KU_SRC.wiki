@@ -10,4 +10,4 @@
 
 ![](https://www.img.live/images/2019/04/27/image2custom.jpg)
 
-# INTERRATION 1
+# INTEGRATION 1
