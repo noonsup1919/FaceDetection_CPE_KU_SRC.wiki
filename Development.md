@@ -11,3 +11,5 @@
 ![](https://www.img.live/images/2019/04/27/image2custom.jpg)
 
 # INTEGRATION 1
+1. แสดงภาพเว็ปแคมใน QT
+2. กดปุ่ม Play,Pause ได้
