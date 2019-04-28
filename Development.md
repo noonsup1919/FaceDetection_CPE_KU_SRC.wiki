@@ -12,6 +12,8 @@
 
 ## INTEGRATION 1
 1. แสดงภาพเว็ปแคมใน QT
+***
+
 ![](https://www.img.live/images/2019/04/29/pic5.png)
 2. กดปุ่ม Play,Pause ได้
 
