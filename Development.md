@@ -13,6 +13,7 @@
 ## INTEGRATION 1
 1. แสดงภาพเว็ปแคมใน QT
 2. กดปุ่ม Play,Pause ได้
+![](https://www.img.live/images/2019/04/29/pic5.png)
 
 ## INTEGRATION 2
 1. ตรวจจับใบหน้า
