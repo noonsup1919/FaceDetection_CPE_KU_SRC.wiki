@@ -12,24 +12,15 @@
 
 ## INTEGRATION 1
 1. แสดงภาพเว็ปแคมใน QT
-***
-
 ![](https://www.img.live/images/2019/04/29/pic5.png)
 2. กดปุ่ม Play,Pause ได้
 
-***
-
 ## INTEGRATION 2
 1. ตรวจจับใบหน้า
-***
-
 ![](https://www.img.in.th/images/dc606510a0571aad78cf684d97a3f3c3.png)
 เราตรวจจับใบหน้าด้วยวิธีการ Haar-features ในที่นี้ Haar Cascade เป็น Feature หนึ่งในไลบรารี่ของ OpenCV
 ![](https://www.img.in.th/images/5a695fe4aa08f1b027be885dbbe7d122.png)
 2. เลือกเงื่อนไขในการตรวจจับ
 
-***
-
 ## INTEGRATION 3
 1. แสดงผลลัพธ์
-***
