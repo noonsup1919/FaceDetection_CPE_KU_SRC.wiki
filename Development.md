@@ -17,7 +17,9 @@
 
 ![](https://www.img.live/images/2019/04/29/pic5.png)
 2. กดปุ่ม Play,Pause ได้
+> หลังจากที่เราออกแบบหน้าตา GUI ด้วยโปรแกรม qt Creator แล้ว เราได้ทำการเพิ่มโค้ดเพื่อแสดงภาพจากปุ่ม Play และทำการหยุดแสดงภาพจากปุ่ม Pause ได้
 
+![](https://www.img.in.th/images/16671b3b3dcccb96a6f7a1fa8d9d113d.png)
 ## INTEGRATION 2
 1. ตรวจจับใบหน้า
 ![](https://www.img.in.th/images/dc606510a0571aad78cf684d97a3f3c3.png)
