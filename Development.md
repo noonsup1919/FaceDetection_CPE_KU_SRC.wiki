@@ -23,6 +23,7 @@
 ![](https://www.img.in.th/images/61acbaaef4ed1819ca1779ce26449799.jpg)
 
 > หลังจากที่ทำการ detect ใบหน้าด้วยวิธี Haar-features แล้วเราจึงกำหนด frame เพื่อให้เห็นส่วนของใบหน้าที่เกิดจากการ detect ชัดเจนขึ้น 
+
 ![](https://www.img.in.th/images/5a695fe4aa08f1b027be885dbbe7d122.png)
 2. เลือกเงื่อนไขในการตรวจจับ
 
