@@ -19,6 +19,7 @@
 1. ตรวจจับใบหน้า
 ![](https://www.img.in.th/images/dc606510a0571aad78cf684d97a3f3c3.png)
 เราตรวจจับใบหน้าด้วยวิธีการ Haar-features ในที่นี้ Haar Cascade เป็น Feature หนึ่งในไลบรารี่ของ OpenCV
+![](https://www.img.in.th/images/5a695fe4aa08f1b027be885dbbe7d122.png)
 2. เลือกเงื่อนไขในการตรวจจับ
 
 ## INTEGRATION 3
