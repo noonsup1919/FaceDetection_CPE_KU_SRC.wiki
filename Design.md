@@ -13,5 +13,6 @@
 
 หลังจากนั้นเราได้ทำการแปลงไฟล์โดยสามารถทำได้หลายวิธีคือ
 * ทำการแปลงใน Command Prompt โดยใช้คำสั่งดังรูป
-![](https://www.img.live/image/7FWXLl)
+![](https://www.img.in.th/images/4a7983ec331ebeab9b8b199bd626c062.png)
+
 
