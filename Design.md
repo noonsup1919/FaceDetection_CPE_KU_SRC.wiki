@@ -12,6 +12,9 @@
 * ทำการแปลงใน Command Prompt โดยใช้คำสั่งดังรูป
 ![](https://www.img.in.th/images/4a7983ec331ebeab9b8b199bd626c062.png)
 
-`จะได้ผลลัพธ์ออกมาเป็น`
-![](https://www.img.in.th/images/6b58af5035bb13bf1b26ac939498bd07.png)
+> จะได้ผลลัพธ์ออกมาเป็น
+> ![](https://www.img.in.th/images/6b58af5035bb13bf1b26ac939498bd07.png)
+
+* วิธีการใช้โค้ดในการแปลง
+
 
