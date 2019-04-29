@@ -1,9 +1,11 @@
 การออกแบบ
 ### 1.การออกแบบหน้าตา Interface
-![](https://www.img.in.th/images/cb2eae697cd1e9c36e68d46ed6819a2c.png)
+![](https://www.img.live/images/2019/04/29/pic9.png)
 * 1.แสดงผลกล้อง Detection
-* 2.ปุ่มการทำงาน Play ของกล้อง Detection
-* 3.ปุ่มการทำงาน Pause ของกล้อง Detection
-* 4.แสดงผลตารางข้อมูล
+* 2.สไลด์โฟกัสขนาดของผล Detection ใบหน้า ระยะใกล้ไกล
+* 3.ปุ่มการทำงาน Play ของกล้อง Detection ให้กล้องทำงาน
+* 4.ปุ่มการทำงาน Pause ของกล้อง Detection ให้กล้องหยุดการทำงานชั่วขณะ
+* 5.ปุ่มการทำงาน Capture ของกล้อง Detection ให้ทำการจับภาพใบหน้าที่ต้องการ
+* 6.แสดงผลรูปภาพที่ทำการจับภาพใบหน้าหลังจากกดปุ่ม Capture
 ### 2.การแก้ไฟล์ .ui เป็นไฟล์ .py
 ![](https://www.img.live/images/2019/04/24/pic3.png)
