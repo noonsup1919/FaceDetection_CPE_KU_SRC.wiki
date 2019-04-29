@@ -17,4 +17,6 @@
 
 จะได้ผลลัพธ์ออกมาเป็น
 ![](https://www.img.in.th/images/6b58af5035bb13bf1b26ac939498bd07.png)
+***
+
 
