@@ -31,6 +31,10 @@
 
 ![](https://www.img.in.th/images/5a695fe4aa08f1b027be885dbbe7d122.png)
 2. เลือกเงื่อนไขในการตรวจจับ
+เราสามรถจับหน้าของบุคคลที่เราต้องการได้โดยใช้ปุ่มกด Capture และรูปภาพที่ถูก Capture ไว้จะเก็บไว้ในโฟล์เดอร์ที่เราสร้างไว้
+![](https://www.img.live/images/2019/04/30/pic21.png)
+
 
 ## INTEGRATION 3
 1. แสดงผลลัพธ์
+![](https://www.img.live/images/2019/04/30/pic20.png)
