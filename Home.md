@@ -25,7 +25,7 @@ download model via link https://drive.google.com/drive/folders/1nx4po3BAp1djfJd3
 
 ![](https://www.img.live/images/2019/04/30/pic203e413.png)
 
-![](https://www.img.live/images/2019/04/30/pic15a89cd.png)
+
 
 
 
