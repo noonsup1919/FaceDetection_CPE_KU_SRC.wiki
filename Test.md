@@ -1,9 +1,5 @@
 # Test Face Detection
 ทำการทดสอบบุคคล
-สำหรับ 1 บุคคล
-
-![](https://www.img.live/images/2019/04/30/pic15.png)
-
 สำหรับ 2 บุคคล
 
 ![](https://www.img.live/images/2019/04/30/pic16.png)
